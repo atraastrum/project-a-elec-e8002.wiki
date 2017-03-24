@@ -5,4 +5,7 @@ When an instance of QPontentiostat is created, an instance of Potentiostat objec
 3. Configure step signal
 4. Start the experiment
 
-Once experiment is started QPotentiostat will poll for data via method calls to Potentiostat. During the experiment you can stop the experiment completly or pause it.                    
+Once experiment is started QPotentiostat will poll for data via method calls to Potentiostat. During the experiment you can stop the experiment completly or pause it.      
+
+Warning:
+Values of the step signal can't be changes while potentiostat is measurement current event if measurement is paused. Measrument must be stoped, cell switch turned off and potetntiosta closed and only than new values applied with. Actually I'm not sure of this requirement, need to investigate.    
