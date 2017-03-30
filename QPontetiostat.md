@@ -9,3 +9,8 @@ Once experiment is started QPotentiostat will poll for data via method calls to 
 
 Warning:
 Values of the step signal can't be changes while potentiostat is measurement current event if measurement is paused. Measrument must be stoped, cell switch turned off and potetntiosta closed and only than new values applied with. Actually I'm not sure of this requirement, need to investigate.    
+
+QPotentiostat object can be in different states. Right now three different states are implemented:
+* DeviceNotDetected: Gamry Potentiostat is not detected. Experiment can't be started or stopped.
+* ExperimentRunning: Gamry is measuring current.  
+* ExperimentNotRunning: Gamry Potentiostat detected. Now experiment can be started.   
